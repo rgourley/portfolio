@@ -1,0 +1,85 @@
+{
+ "slug": "canva-cora",
+ "topic": "AI design",
+ "headline": "Canva replaces its AI assistant with Cora, one agent across all its tools",
+ "dek": "Cora builds designs you can still change by hand, and free users get it too. How good it is, only Canva has said so far.",
+ "summary": "Canva launched Cora on December 8, an AI agent that replaces the assistant it released in April and then paused. Free and paid users in five countries get it first.",
+ "tested": "Not tested by this site. Canva's own pages turn automated readers away, so the facts come from three news reports published on launch day. The examples and the cost figures in them are Canva's.",
+ "glance": [
+  [
+   "Launched",
+   "December 8, 2026"
+  ],
+  [
+   "Replaces",
+   "The AI assistant Canva launched in April"
+  ],
+  [
+   "Who gets it",
+   "Free and paid users"
+  ],
+  [
+   "Where",
+   "United States, Canada, United Kingdom, Australia, New Zealand"
+  ],
+  [
+   "Levels",
+   "Standard, Premium and Ultra"
+  ],
+  [
+   "Runs on",
+   "Canva's own models, says TechCrunch"
+  ],
+  [
+   "AI off switch",
+   "Added in November, says SiliconANGLE"
+  ]
+ ],
+ "body": [
+  "On December 8, Canva, the online design tool, launched Cora, an AI agent that works across its whole platform. Cora replaces the AI assistant Canva launched in April.",
+  "Cora makes presentations, documents, sheets, websites, social media posts and videos, The Verge reports. In examples Canva showed, it turned social posts into a seven-page presentation, and made a poster, a LinkedIn post and a spreadsheet from a single prompt. It can also keep working in the background while you are away from your computer.",
+  "You can change the result by hand. Cora builds a design from separate elements, so you can adjust the colors, fonts and graphics in Canva's editor. You can also ask Cora to change one part and leave the rest alone, SiliconANGLE reports. And you don't have to start from an empty prompt: as you type, Cora shows templates it can use as a reference. Canva says it pays creators each time Cora uses their templates.",
+  "## What changed since April",
+  "The April assistant relied on separate agents for different jobs, such as videos, documents and presentations. Cora is one agent that can use all of Canva's functions as tools. Canva says that makes it better at coordinating between tools and at following design guidelines.",
+  "Canva paused the April rollout shortly after it began. The Verge reports that Canva cited cost and server load. Melanie Perkins, Canva's co-founder and chief executive, also named quality. She said one option was to push ahead \"knowing we weren't there with the quality ratio that we wanted\", and the other was to rebuild.",
+  "Canva says Cora is 90% cheaper to run than the April assistant. It also says that in its own tests, Cora made designs at as little as 1/16th of the cost of the most advanced models from other companies. Neither figure is a price for you, and none of the three reports says the saving will be passed on.",
+  "## Before you try it",
+  "Cora is rolling out to free and paid users in five countries: the United States, Canada, the United Kingdom, Australia and New Zealand. Canva says more will follow. The reports give no dates for that.",
+  "You choose between three levels, called Standard, Premium and Ultra. SiliconANGLE describes them as a balance between cost and capability, from everyday work to advanced reasoning. The reports don't say what each level costs or which ones the free plan includes.",
+  "If you would rather not use AI, SiliconANGLE reports that Canva added an AI off switch in November.",
+  "Nobody quoted in the three reports describes an independent test of Cora, and none of the writers says they tried it. If you get access, give it a brief your team has already finished, and count what you have to fix by hand."
+ ],
+ "media": {
+  "one-agent": {
+   "file": "canva-cora/one-agent.png",
+   "w": 1600,
+   "h": 900,
+   "alt": "A drawing of one request going to one AI agent and coming out as several designs. The request on the left reads: Here is a photo of our new mug. Make a poster, slides and a web page for it. A line runs to a circle labeled One AI agent, and from there to a poster, a set of slides and a web page that share the same colors. The title on the poster is outlined, as if selected for editing.",
+   "caption": "A drawing, not a screenshot. One request goes to one agent, which makes several designs that match. The outlined title stands for a part you can still change by hand. The mug and the designs are made up for this drawing.",
+   "credit": "Robert Creative News",
+   "license": "Own work",
+   "source": "https://www.robertcreative.com/blog/news"
+  }
+ },
+ "lead": "one-agent",
+ "related": [],
+ "sources": [
+  {
+   "id": "verge",
+   "title": "The Verge on the launch of Cora",
+   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+  },
+  {
+   "id": "techcrunch",
+   "title": "TechCrunch on the launch of Cora",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+  },
+  {
+   "id": "siliconangle",
+   "title": "SiliconANGLE on the launch of Cora",
+   "url": "https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/"
+  }
+ ],
+ "date": "2026-12-08",
+ "approved": "2026-12-08T18:34:19.474Z"
+}

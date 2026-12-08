@@ -1,0 +1,112 @@
+{
+ "slug": "figma-canvas-in-chatgpt",
+ "topic": "AI design",
+ "headline": "Figma's design canvas now opens inside ChatGPT",
+ "dek": "A team can work in one Figma Design file right beside the chat. Before you plan a session around it, check your Figma plan.",
+ "summary": "Figma Design files now open inside the ChatGPT desktop app, so a team can edit together next to the chat. Teams on Figma's Starter plan can connect, but Figma doesn't list that plan for writing to the canvas.",
+ "tested": "Not tested by this site. The facts come from Figma's own pages and from news reports that repeat them.",
+ "glance": [
+  [
+   "Announced",
+   "December 3, 2026"
+  ],
+  [
+   "You need",
+   "The ChatGPT desktop app with the Figma plugin, and edit access to the file for ChatGPT to change it"
+  ],
+  [
+   "Plans",
+   "Starter can connect, but Figma doesn't list it for writing to the canvas"
+  ],
+  [
+   "Reading limit",
+   "Up to 20 a month on Starter, up to 200 a day with a Full or Dev seat on Professional"
+  ],
+  [
+   "To write outside your drafts",
+   "A Full seat, says Figma's developer documentation"
+  ],
+  [
+   "Price",
+   "Not in the release note or the Figma pages linked under this story"
+  ],
+  [
+   "Uses Figma AI credits",
+   "Prompts to the Figma agent, even inside ChatGPT"
+  ],
+  [
+   "Only in Figma itself",
+   "The code editor for code layers, and file access settings"
+  ]
+ ],
+ "body": [
+  "A design change often starts in a chat and ends in a Figma file. On December 3, Figma made its design canvas open inside ChatGPT. With the updated Figma plugin, you paste a link to a file and ask ChatGPT to open Figma Design. The file opens inside ChatGPT, where you can keep it beside the chat, and teammates can work in it at the same time.",
+  "Select an element, such as a button, and ChatGPT uses it as the context for your request. You can also change the result by hand. Figma says you see other people's edits as they happen.",
+  "The changes ChatGPT makes go through Figma's MCP server, the connection that lets AI agents read and change Figma files. Figma says an agent can build with the components and variables your team already has.",
+  "## Before you try it",
+  "Figma's [setup page](https://help.figma.com/hc/en-us/articles/39888629089175-Codex-and-Figma-Set-up-the-MCP-server) says the plugin needs the ChatGPT desktop app. On Organization and Enterprise plans, a Figma admin may have to approve the connection first. If the plugin doesn't show up, the page says to ask your OpenAI administrator to check that third-party plugins are allowed and the Figma tools are approved.",
+  "Check your Figma plan. A Starter team can connect, but Figma doesn't list Starter for letting ChatGPT change a file. The setup page includes Starter. The page about writing to the canvas leaves it out, and asks for edit access to the file. Whether a Starter team can open the canvas in ChatGPT and edit by hand is not clear: the [page about it](https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT) names no plans.",
+  "Figma's developer documentation says the MCP server's tools that read from Figma work up to 20 times a month on Starter. On the Professional plan, with the seat types Figma calls Full or Dev, it is up to 200 a day. Tools that write to Figma files are exempt.",
+  "Figma's release note and the Figma pages linked under this story give no price for the plugin and don't say which ChatGPT accounts can use it. Figma says actions in ChatGPT generally count only against your OpenAI usage. Prompts to the Figma agent still use Figma AI credits.",
+  "The code editor for code layers and the settings for who can access a file still need Figma in a browser or its desktop app.",
+  "How well it works is still an open question. The news reports listed under this story repeat what Figma says. Figma itself says that what an agent writes to the canvas may need manual review and cleanup. If your team is on Starter, try one small change in a test file first."
+ ],
+ "media": {
+  "chat-beside-canvas": {
+   "file": "figma-canvas-in-chatgpt/chat-beside-canvas.png",
+   "w": 1600,
+   "h": 900,
+   "alt": "A drawing of a window split into a chat and a shared design file. In the chat, a request about a selected button asks for a quiet version of it, and the answer says another style was added. The design file shows a checkout screen and an order placed screen. The Pay now button is selected, a new Pay later button sits under it, and cursors with name tags show teammates in the file.",
+   "caption": "A drawing, not a screenshot. The chat is on the left and the shared file on the right. The selected button is what the request is about, and the cursors with name tags are teammates working in the same file.",
+   "credit": "Robert Creative News",
+   "license": "Own work",
+   "source": "https://www.robertcreative.com/blog/news"
+  }
+ },
+ "lead": "chat-beside-canvas",
+ "related": [],
+ "sources": [
+  {
+   "id": "figma-release-note",
+   "title": "Figma release notes, December 3, 2026",
+   "url": "https://www.figma.com/release-notes/?title=design-with-your-team-live-on-the-figma-canvas-inside-chatgpt"
+  },
+  {
+   "id": "figma-design-in-chatgpt",
+   "title": "Figma help: Figma Design in ChatGPT",
+   "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT"
+  },
+  {
+   "id": "figma-chatgpt-setup",
+   "title": "Figma help: set up the MCP server for ChatGPT",
+   "url": "https://help.figma.com/hc/en-us/articles/39888629089175-Codex-and-Figma-Set-up-the-MCP-server"
+  },
+  {
+   "id": "figma-write-to-canvas",
+   "title": "Figma help: Write to canvas",
+   "url": "https://help.figma.com/hc/en-us/articles/42495251338775-Write-to-canvas"
+  },
+  {
+   "id": "figma-mcp-intro",
+   "title": "Figma developer documentation: the Figma MCP server",
+   "url": "https://developers.figma.com/docs/figma-mcp-server/"
+  },
+  {
+   "id": "figma-mcp-limits",
+   "title": "Figma developer documentation: rate limits and access",
+   "url": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/"
+  },
+  {
+   "id": "pivotnews",
+   "title": "Pivot News on the release note",
+   "url": "https://pivotnews.ai/design/figma-says-its-chatgpt-plugin-now-opens-a-live-shared"
+  },
+  {
+   "id": "ux-news",
+   "title": "UX News on the announcement",
+   "url": "https://ux-news.com/figma-collaborative-canvas-chatgpt/"
+  }
+ ],
+ "date": "2026-12-08",
+ "approved": "2026-12-08T18:19:55.648Z"
+}

@@ -70,6 +70,7 @@ const nextConfig = {
       { source: '/llms.txt', headers: [text] },
       { source: '/llms-full.txt', headers: [text] },
       { source: '/feed.xml', headers: [text] },
+      { source: '/blog/news/feed.xml', headers: [text] },
       { source: '/sitemap.xml', headers: [text] },
       { source: '/.well-known/mcp.json', headers: [text] },
     ];
@@ -79,6 +80,7 @@ const nextConfig = {
       // Markdown copies of posts and case studies for LLMs and agents: /blog/<slug>.md
       { source: '/blog/:slug.md', destination: '/md/blog/:slug' },
       { source: '/work/:slug.md', destination: '/md/work/:slug' },
+      { source: '/blog/news/:slug.md', destination: '/md/blog/news/:slug' },
       // Every other page too: /about.md, /projects/proxies.md and so on; the home is /md and /index.md
       { source: '/index.md', destination: '/md' },
       ...MD_PAGES.map((p) => ({ source: `/${p}.md`, destination: `/md/${p}` })),

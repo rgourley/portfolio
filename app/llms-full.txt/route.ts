@@ -1,5 +1,6 @@
 import { getAllBlogPosts, getAllWork } from "@/lib/content";
 import { SITE_URL, SITE_SUMMARY, blogMarkdown, workMarkdown } from "@/lib/site";
+import { getNews, newsMarkdown } from "@/lib/news";
 import { agentMarkdown } from "@/lib/agent-views";
 import type { MdRoute } from "@/lib/md-routes";
 
@@ -28,6 +29,7 @@ export function GET() {
     ...PAGES.map((r) => agentMarkdown(r, { footer: false }).trim()),
     ...getAllWork().map((w) => workMarkdown(w.slug)),
     ...getAllBlogPosts().map((p) => blogMarkdown(p.slug)),
+    ...getNews().filter((s) => !s.draft).map((s) => newsMarkdown(s).trim()),
   ].filter(Boolean);
 
   return new Response(sections.join("\n\n---\n\n"), {

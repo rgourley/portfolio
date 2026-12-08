@@ -1,6 +1,7 @@
 import { getAllBlogPosts, getAllWork } from "@/lib/content";
 import { SITE_URL, SITE_SUMMARY } from "@/lib/site";
 import { CASES } from "@/lib/cases";
+import { NEWS, getNews } from "@/lib/news";
 import { profileBlock } from "@/lib/profile";
 
 export const dynamic = "force-static";
@@ -12,6 +13,11 @@ export function GET() {
     .join("\n");
   const posts = getAllBlogPosts()
     .map((p) => `- [${p.title}](${SITE_URL}/blog/${p.slug}.md): ${p.description}`)
+    .join("\n");
+
+  const news = getNews()
+    .filter((s) => !s.draft)
+    .map((s) => `- [${s.headline}](${SITE_URL}${NEWS.path}/${s.slug}.md): ${s.summary || s.dek || ""}`)
     .join("\n");
 
   const body = `# Robert Gourley
@@ -28,7 +34,7 @@ ${profileBlock()}
 - [Resume](${SITE_URL}/resume.md): Experience, skills and roles
 - [Services](${SITE_URL}/services.md): Product design consulting
 - [Leadership](${SITE_URL}/leadership.md): Fractional design leadership
-- [Newsletter](${SITE_URL}/newsletter.md): The Autonomy Report, a weekly briefing on agentic AI
+- [Newsletter](${SITE_URL}${NEWS.path}letter.md): The Autonomy Report, a weekly briefing on agentic AI
 - [Contact](${SITE_URL}/contact.md): How to reach me
 
 ## Case studies
@@ -50,9 +56,14 @@ ${work}
 - [Open models](${SITE_URL}/blog/open-models.md): The section on open models you can run yourself (image generation, diffusion models, local LLMs), its posts grouped by topic
 ${posts}
 
+## News
+- [${NEWS.name}](${SITE_URL}${NEWS.path}.md): ${NEWS.description} ${NEWS.made}
+${news}
+
 ## Optional
 - [Manifest](${SITE_URL}/.well-known/mcp.json): Every resource with its HTML, Markdown and JSON URL
 - [RSS feed](${SITE_URL}/feed.xml)
+- [News RSS feed](${SITE_URL}${NEWS.path}/feed.xml)
 - [Open models RSS feed](${SITE_URL}/blog/open-models/feed.xml)
 - [Sitemap](${SITE_URL}/sitemap.xml)
 `;

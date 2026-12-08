@@ -17,6 +17,7 @@ import { GH as SUITE_GH, PATT, STY } from "@/lib/financial-ui-suite";
 import { CTRL } from "@/lib/coaster-about";
 import { R } from "@/lib/links";
 import { MD_ROUTES, type MdRoute } from "@/lib/md-routes";
+import { NEWS, getNews, getNewsStory, newsMarkdown, storyPath } from "@/lib/news";
 import { OPEN_MODELS, openModelGroups } from "@/lib/sections";
 import { PACK_URL } from "@/lib/links";
 import { POSITIONING, FOOTER_LINE, profileBlock } from "@/lib/profile";
@@ -74,6 +75,20 @@ export function workAgentMarkdown(slug: string): string | null {
   return md ? withFooter(md) : null;
 }
 
+/** A news story's agent document: what /md/blog/news/<slug> serves and what the story's valve shows. Null when there is no such story. */
+export function newsAgentMarkdown(slug: string): string | null {
+  const s = getNewsStory(slug);
+  return s ? withFooter(newsMarkdown(s)) : null;
+}
+
+/** The News section as an agent document: what /md/blog/news serves and what the section's valve shows. */
+export function newsIndexAgentMarkdown(): string {
+  const list = getNews().map((s) => `- [${s.headline}](${SITE_URL}/md${storyPath(s)}) (${s.draft ? "draft" : s.date}): ${s.summary || s.dek || ""}`).join("\n");
+  return withFooter(
+    `# ${NEWS.name}\n\nURL: ${SITE_URL}${NEWS.path}\n\n> ${NEWS.description}\n\n- how: ${NEWS.made}\n- feed: ${SITE_URL}${NEWS.path}/feed.xml\n\n## Stories\n\n${list || "No stories yet."}`
+  );
+}
+
 /** The Open models hub as an agent document: what /md/blog/open-models serves and what the hub's valve shows. */
 export function openModelsAgentMarkdown(): string {
   const groups = openModelGroups(getAllBlogPosts());
@@ -129,7 +144,9 @@ ${profileBlock()}
 - posts: ${SITE_URL}/md/blog/{slug}
 - case_studies: ${SITE_URL}/md/work/{slug}
 - json: ${SITE_URL}/api/blog, ${SITE_URL}/api/work, ${SITE_URL}/api/projects
+- news: ${SITE_URL}/md${NEWS.path}/{slug}
 - feed: ${SITE_URL}/feed.xml
+- news_feed: ${SITE_URL}${NEWS.path}/feed.xml
 - negotiation: every page answers Accept: text/markdown with its twin, or the same path with .md added
 - user_agents: a request with no browser user agent (curl, wget, python-requests, Go, Node, the AI fetchers) gets the markdown twin by default; send Accept: text/html to get the page`,
   }),
@@ -261,7 +278,8 @@ ${ISSUES.map((x) => "  - " + x).join("\n")}`,
       body:
         `GET ${SITE_URL}/api/blog\nAccept: application/json\n\n[\n` +
         posts.map((p) => `  {"slug": "${p.slug}", "date": "${p.date}", "title": "${p.title.replace(/"/g, '\\"')}",\n   "markdown": "${SITE_URL}/md/blog/${p.slug}"}`).join(",\n") +
-        "\n]\n\n# Every post has a markdown twin at /md/blog/{slug}. Same words, no layout.",
+        "\n]\n\n# Every post has a markdown twin at /md/blog/{slug}. Same words, no layout." +
+        `\n# News is a section of its own, not in the list above: ${SITE_URL}/md${NEWS.path}`,
     };
   },
 };

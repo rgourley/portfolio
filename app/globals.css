@@ -398,6 +398,24 @@ html[data-mode="dark"] .term i,html[data-mode="dark"] .term b{color:var(--ink-di
 .post .meta{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:56px;white-space:normal}
 .post figure{margin:0 0 64px}
 .post .body figure{margin:3em 0}
+/* the news section: facts and sources under the story, the draft line, how stories are made */
+.post.news h1{font-size:clamp(38px,5.4vw,76px);line-height:1.02;max-width:20ch}
+.post.news .body{margin-bottom:64px}
+.post.news .hero figcaption a{color:inherit}
+.newsfacts{max-width:66ch}
+.newsfacts section{margin:0 0 48px}
+.newsfacts h2{font-weight:400;font-size:24px;letter-spacing:-.02em;margin:0 0 14px}
+.newsfacts dl,.newsfacts ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink-ghost)}
+.newsfacts dl div,.newsfacts li{padding:12px 0;border-bottom:1px solid var(--ink-ghost);font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+.newsfacts dl div{display:grid;grid-template-columns:170px 1fr;gap:4px 28px}
+.newsfacts li a{text-decoration:underline;text-decoration-color:var(--ink-dim);text-underline-offset:4px}
+.newsfacts dt{color:var(--ink-dim)}
+.newsfacts dd{margin:0}
+.newsmade{max-width:62ch;font-size:15px;line-height:1.55;color:var(--ink-mid);margin:0 0 48px}
+.newsempty{font-size:20px;color:var(--ink-mid);margin:0 0 12vh}
+.newsdraft{display:table;font-size:15px;line-height:1.5;margin:0 0 28px;padding:8px 14px;border:1px solid var(--ink);border-radius:3px}
+.newsfix{border-left:1px solid var(--ink);padding-left:20px}
+@media (max-width:640px){.newsfacts dl div{grid-template-columns:1fr}}
 .post .body{max-width:66ch}
 .post .body h2,.post .body h3,.post .body h4{font-weight:400;letter-spacing:-.02em;line-height:1.2;margin:2.2em 0 .7em;padding-top:0}
 .post .body h2{font-size:30px}.post .body h3{font-size:24px}.post .body h4{font-size:19px}
