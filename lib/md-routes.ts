@@ -24,10 +24,12 @@ export function isMdRoute(path: string): path is MdRoute {
   return (MD_ROUTES as readonly string[]).includes(path);
 }
 
-/** The markdown twin of a page path, or null when the page has none. Posts and case studies have one per slug. */
+/** The markdown twin of a page path, or null when the page has none. Posts, case studies and news stories have one per slug. */
 export function markdownTwin(path: string): string | null {
   if (isMdRoute(path)) return path === "/" ? "/md" : `/md${path}`;
   const m = path.match(/^\/(blog|work)\/([^/]+)$/);
   if (m && !m[2].endsWith(".md") && m[2] !== "opengraph-image") return `/md/${m[1]}/${m[2]}`;
+  const story = path.match(/^\/blog\/news\/([^/.]+)$/);
+  if (story && story[1] !== "opengraph-image") return `/md/blog/news/${story[1]}`;
   return null;
 }

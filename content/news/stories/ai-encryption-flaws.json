@@ -1,0 +1,109 @@
+{
+ "slug": "ai-encryption-flaws",
+ "topic": "Breakthroughs",
+ "headline": "AI companies say they found flaws in some encryption that protects the internet",
+ "dek": "The two companies say they told the US government and are restricting access to the findings. For a product team, the job for now is a few questions to the people who run its hosting and certificates.",
+ "summary": "OpenAI and Anthropic say their researchers found weaknesses in some of the encryption that protects the internet while testing unreleased AI models, and that the public is in no immediate danger. They have not said which encryption, so outside cryptographers can only guess.",
+ "tested": "Not tested by this site. The findings are secret.",
+ "glance": [
+  [
+   "Who says so",
+   "OpenAI and Anthropic, in a joint statement on December 5, 2026"
+  ],
+  [
+   "Which encryption",
+   "Not said by the companies or the US agencies"
+  ],
+  [
+   "Kept secret",
+   "The findings, the methods and the exact discovery timelines"
+  ],
+  [
+   "Government advice",
+   "From the NSA on December 2, 2026, to owners, operators and vendors of National Security Systems"
+  ],
+  [
+   "The companies' own move",
+   "To post-quantum encryption in the first half of 2027"
+  ],
+  [
+   "A date for websites",
+   "March 15, 2027, when Chrome stops trusting some certificates, Help Net Security reports"
+  ],
+  [
+   "Anthropic's papers of November 30",
+   "A separate matter, says the joint statement"
+  ]
+ ],
+ "body": [
+  "Nearly every digital product leans on cryptography, the math that keeps a connection private and proves a site is genuine. On December 5, OpenAI and Anthropic said in a joint statement that their researchers, while testing unreleased AI models, had separately found weaknesses in some of the cryptography that protects the internet. They did not say which.",
+  "The statement says the weaknesses are in the underlying mathematics and have always existed, and that they are not an immediate threat to the public. They are restricting access to the findings and are not publishing their methods or exact discovery timelines. Both companies sell AI models, so this is their own account.",
+  "Both companies back a faster move to post-quantum cryptography. Encryption rests on math problems that are easy in one direction and hard to reverse. Post-quantum standards are newer methods designed to withstand future quantum computers. NIST, the US standards institute, finalized its first three in 2024. The companies say these rely on different math principles that do not share the weaknesses, and that they will move their own systems in the first half of 2027.",
+  "## What is known so far",
+  "On December 2, three agencies, among them the National Security Agency (NSA), said American AI companies had disclosed discoveries that affect some cryptography in use. Their assessment, made in consultation with those companies, was that recent advances do not present an immediate and widespread threat to it. The NSA gave a reason to hurry: adversaries are already collecting encrypted information to decrypt later.",
+  "There is one informed guess. An NSA advisory tells organizations to flag their use of elliptic curves, a widely used family of encryption methods, except for two named ones, the trade site CSO Online reported on December 3. Cryptographer Filippo Valsorda concluded that the smaller, 256-bit curves are likely broken or much weaker than thought, and that the attack probably works on ordinary computers rather than a future quantum one. CSO Online wrote that the NSA had not confirmed his reading.",
+  "Google has decided to stop trusting certificate issuers' keys that use one of those curves, P-256, in its Chrome browser, and Firefox maker Mozilla is evaluating measures to move away from it, the security news site Help Net Security reported. Which methods are affected is still not known, it wrote.",
+  "The earlier alarm was about something else. On November 30, Anthropic published four papers made with an internal Claude model. They include an attack on the math behind two of the new standards. A group of cryptographers confirmed the finding, the magazine Scientific American reported. It and the news sites Ars Technica and Live Science, all writing before the joint statement, call the attack theoretical: it needs a quantum computer far more powerful than any that exist today, and at the key sizes used today it would still be slower than guessing the key. Whether it can be made practical is unclear, Scientific American wrote. The joint statement says the weaknesses it describes are unrelated to these papers.",
+  "## What a team can do",
+  "The NSA's advice is addressed to those who own, run or supply US national security systems, though it also lists steps for organizations in general: list where cryptography is used, assess the risk, and verify that vendors are ready. A product team can borrow the last one and ask its hosting and sign-in providers when they will switch.",
+  "One date matters. A certificate is the file that proves a site is genuine, and it depends on the key of the company that issued it. On March 15, 2027, Chrome will stop trusting issuers' keys of the P-256 type and show a full-page warning on sites that depend on one, Help Net Security reports. Ask whoever manages your site's certificate whether it depends on such a key, and if so, to get a replacement from the issuer or host before that date."
+ ],
+ "media": {
+  "old-and-new": {
+   "file": "ai-encryption-flaws/old-and-new.png",
+   "w": 1600,
+   "h": 900,
+   "alt": "A drawing with two boxes side by side and a dashed box below. The left box has a lock with a question mark and reads: Some encryption in use today. OpenAI and Anthropic say they found weaknesses in its math while testing AI models. The details are secret. The right box has a closed lock and reads: The newer standards. The companies say these use different math and don't share the secret weaknesses. The dashed box reads: A separate finding, already published. A paper made with Anthropic's AI describes an attack on the math behind two of the newer standards. Cryptographers say it is far too slow to use.",
+   "caption": "A drawing of what the companies say, and of a separate finding.",
+   "credit": "Robert Creative News",
+   "license": "Own work",
+   "source": "https://www.robertcreative.com/blog/news"
+  }
+ },
+ "lead": "old-and-new",
+ "related": [],
+ "sources": [
+  {
+   "id": "joint-statement",
+   "title": "Joint statement from OpenAI and Anthropic, December 5, 2026",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+  },
+  {
+   "id": "cisa",
+   "title": "Joint statement by three US agencies, December 2, 2026",
+   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+  },
+  {
+   "id": "nsa",
+   "title": "NSA press release, December 2, 2026",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+  },
+  {
+   "id": "helpnet",
+   "title": "Help Net Security on the joint statement, December 7, 2026",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
+  },
+  {
+   "id": "cso",
+   "title": "CSO Online on the NSA announcement, December 3, 2026",
+   "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+  },
+  {
+   "id": "ars",
+   "title": "Ars Technica on Anthropic's papers, December 1, 2026",
+   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+  },
+  {
+   "id": "sciam",
+   "title": "Scientific American on Anthropic's papers, November 30, 2026",
+   "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"
+  },
+  {
+   "id": "livescience",
+   "title": "Live Science on Anthropic's papers, December 3, 2026",
+   "url": "https://www.livescience.com/technology/artificial-intelligence/no-anthropic-didnt-break-encryption-heres-why-cryptographers-are-still-worried"
+  }
+ ],
+ "date": "2026-12-08",
+ "approved": "2026-12-08T19:12:06.397Z"
+}

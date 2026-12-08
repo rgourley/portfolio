@@ -1,11 +1,13 @@
-import type { BlogPost } from "@/lib/content";
 import { SITE_URL, escapeXml } from "@/lib/site";
 
-/** An RSS 2.0 feed of posts: the site feed (/feed.xml) and the section feeds (/blog/open-models/feed.xml) share it. */
-export function rssFeed({ title, link, description, self, posts }: { title: string; link: string; description: string; self: string; posts: BlogPost[] }): Response {
+type FeedPost = { slug: string; title: string; date: string; updated?: string; description?: string };
+
+/** An RSS 2.0 feed of posts: the site feed (/feed.xml), the section feeds (/blog/open-models/feed.xml) and the news share it.
+    `base` is the folder the posts' pages are in. */
+export function rssFeed({ title, link, description, self, posts, base = "/blog" }: { title: string; link: string; description: string; self: string; posts: FeedPost[]; base?: string }): Response {
   const items = posts
     .map((post) => {
-      const url = `${SITE_URL}/blog/${post.slug}`;
+      const url = `${SITE_URL}${base}/${post.slug}`;
       const date = new Date(post.updated || post.date);
       const pubDate = isNaN(date.getTime()) ? "" : `\n      <pubDate>${date.toUTCString()}</pubDate>`;
       return `    <item>

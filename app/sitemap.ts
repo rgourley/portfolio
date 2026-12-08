@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { getAllWork } from '@/lib/content';
 import { getAllBlogPosts } from '@/lib/content';
+import { getNews } from '@/lib/news';
 import { OPEN_MODELS, inOpenModels } from '@/lib/sections';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -82,7 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
-      url: `${baseUrl}/newsletter`,
+      url: `${baseUrl}/blog/newsletter`,
             changeFrequency: 'weekly' as const,
       priority: 0.8,
     },
@@ -150,6 +151,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ? [{ url: `${baseUrl}${OPEN_MODELS.path}`, lastModified: latest(sectionPosts.map((p) => p.updated || p.date)), changeFrequency: 'weekly' as const, priority: 0.7 }]
     : [];
 
-  return [...staticWithDates, ...hub, ...workPages, ...blogPages];
+  // The news section, once it has a story
+  const news = getNews().filter((s) => !s.draft);
+  const newsPages = news.length
+    ? [
+        { url: `${baseUrl}/blog/news`, lastModified: latest(news.map((s) => s.approved || s.date)), changeFrequency: 'daily' as const, priority: 0.8 },
+        ...news.map((s) => ({ url: `${baseUrl}/blog/news/${s.slug}`, lastModified: toDate(s.corrections?.[s.corrections.length - 1]?.date || s.approved || s.date), changeFrequency: 'monthly' as const, priority: 0.6 })),
+      ]
+    : [];
+
+  return [...staticWithDates, ...hub, ...newsPages, ...workPages, ...blogPages];
 }
 

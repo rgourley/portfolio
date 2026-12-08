@@ -1,0 +1,88 @@
+{
+ "slug": "simple-code-before-agents",
+ "topic": "AI workflows",
+ "headline": "Before building an AI agent, see if simpler software will do, Anthropic says",
+ "dek": "The company sells the tools for building AI agents. Its engineers say building the agent is rarely the slow part of a project.",
+ "summary": "Anthropic published the process its engineers use to bring AI agents into large companies. It starts by ruling out simpler software, and it rests on the company's own experience, without figures or named customers.",
+ "tested": "Not tested by this site. The advice is Anthropic's own account of its work with customers, and the news reports listed under this story repeat it.",
+ "glance": [
+  [
+   "Published",
+   "December 7, 2026"
+  ],
+  [
+   "Written by",
+   "Abby Sticha with Anthropic's forward deployed engineers, who work on customer deployments"
+  ],
+  [
+   "Size",
+   "Five phases and 13 steps, a 28 minute read"
+  ],
+  [
+   "Test data",
+   "Real cases, kept as messy as they are. Invented cases only for first prototypes"
+  ],
+  [
+   "After launch",
+   "A named owner who keeps measuring the agent"
+  ]
+ ],
+ "body": [
+  "Sooner or later someone on a product team proposes an AI agent: software in which an AI model directs its own steps and uses other tools to finish a task. On December 7, Anthropic, the company that makes Claude, published the process its engineers follow when they build agents with large companies. Before they plan an agent, they ask whether something else would handle the work better.",
+  "If an existing Claude product already covers the task, the guide suggests starting there. Plain code is its pick for work that follows fixed rules. For sorting or summarizing a text in one pass it suggests a single API call: one request to a service, one answer back. Most real processes are a mix, it says, so its engineers judge the work step by step.",
+  "Anthropic sells what the guide leads to. The page ends with links to pricing and sales, and it points to Claude Managed Agents, Anthropic's service for running agents, which it says is in public beta. An agent can also run at a third-party provider or inside a company's own infrastructure, the guide says.",
+  "## What a small team can use",
+  "The guide is written for large companies, and it keeps coming back to regulated industries. Some of its questions are about the work, whatever the size of the company. Can you name, in one sentence each, what starts the task, what goes in and what done looks like? Is there a written procedure to steer the agent, or could someone write one in days? Will the agent still be worth having in a year, or are newer models likely to make it unnecessary?",
+  "Other parts assume a large company: an executive sponsor, sign-off from risk and compliance teams, and a shared platform for each business unit.",
+  "A team can build a working prototype in days, the guide says. Getting it into real use takes much longer, and in Anthropic's experience the build is rarely the slow part. Setting up environments, access to systems, time from the people who know the work, defining the scope and sign-off are. So it suggests asking for access and starting security reviews on day one. Before the build starts, it wants the approvers to agree in writing what they will judge the agent on.",
+  "Then comes a trial it calls production shadow mode. The agent runs on live cases beside the way the work is done today, and nothing it produces is acted on. The people who know the work grade both by the same standard, and each agent error they find becomes a test case.",
+  "## The evidence behind it",
+  "The guide gives experience, not measurements. It has no figures for how long a project takes and names no customers. The Decoder, an AI news site, and the blog explainx.ai have summarized it. Neither report describes a test of the advice.",
+  "The core advice is older than this guide. Anthropic's article [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) is dated December 19, 2024. It recommended finding the simplest solution possible, and said that might mean not building an agent at all. The new guide links to it. The new guide adds the process around the build: who has to agree, what to test on and where the time goes.",
+  "In June 2025, the software news site SD Times reported a prediction by Gartner, an analyst firm: over 40% of projects built around AI agents will be canceled by the end of 2027. Gartner's reasons were rising costs, unclear business value and weak risk controls.",
+  "The guide calls one failure common: a team builds an agent, and the work turns out to follow fixed rules once someone writes them down. If a colleague proposes an agent, ask for the rules of the task in writing before anyone builds."
+ ],
+ "media": {
+  "what-to-build": {
+   "file": "simple-code-before-agents/what-to-build.png",
+   "w": 1600,
+   "h": 900,
+   "alt": "A drawing with a column called The work and a column called What to build, joined by arrows. Fixed rules, with the example Is the form complete?, points to Plain code: the same answer every time. One pass over a text, with the example What is this message about?, points to A single API call: one question, one answer. Many steps and judgment, with the example Does this case fit the policy?, points to An agent: works through the steps and decides.",
+   "caption": "A drawing made for this story, not a chart from the guide. Anthropic names these three kinds of software, among others. The example questions and the line under each answer are ours.",
+   "credit": "Robert Creative News",
+   "license": "Own work",
+   "source": "https://www.robertcreative.com/blog/news"
+  }
+ },
+ "lead": "what-to-build",
+ "related": [],
+ "sources": [
+  {
+   "id": "guide",
+   "title": "Anthropic: How Anthropic's engineers turn ideas into AI agents, December 7, 2026",
+   "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+  },
+  {
+   "id": "effective",
+   "title": "Anthropic: Building effective agents, December 19, 2024",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents"
+  },
+  {
+   "id": "decoder",
+   "title": "The Decoder on the guide",
+   "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
+  },
+  {
+   "id": "explainx",
+   "title": "explainx.ai on the guide",
+   "url": "https://explainx.ai/blog/anthropic-fde-agent-playbook-checkpoints"
+  },
+  {
+   "id": "sdtimes",
+   "title": "SD Times on Gartner's forecast, June 30, 2025",
+   "url": "https://sdtimes.com/agentic-ai/gartner-more-than-40-of-agentic-ai-projects-will-be-canceled-in-next-few-years/"
+  }
+ ],
+ "date": "2026-12-08",
+ "approved": "2026-12-08T19:03:25.260Z"
+}

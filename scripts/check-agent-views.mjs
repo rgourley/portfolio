@@ -21,10 +21,13 @@ const routesSrc = readFileSync(join(root, "lib", "md-routes.ts"), "utf8");
 const listSrc = routesSrc.slice(routesSrc.indexOf("MD_ROUTES = ["), routesSrc.indexOf("] as const"));
 const routes = [...listSrc.matchAll(/"([^"]+)"/g)].map((m) => m[1]);
 const slugs = (dir) => readdirSync(join(root, "content", dir)).filter((f) => f.endsWith(".md")).map((f) => f.slice(0, -3));
+const stories = readdirSync(join(root, "content", "news", "stories")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5));
 const pairs = [
   ...routes.map((r) => [r, r === "/" ? "/md" : `/md${r}`]),
   ...slugs("blog").map((s) => [`/blog/${s}`, `/md/blog/${s}`]),
   ...slugs("work").map((s) => [`/work/${s}`, `/md/work/${s}`]),
+  ["/blog/news", "/md/blog/news"],
+  ...stories.map((s) => [`/blog/news/${s}`, `/md/blog/news/${s}`]),
 ];
 
 // a browser-like request, so the page comes back as HTML; and a program-like one, which gets the markdown twin

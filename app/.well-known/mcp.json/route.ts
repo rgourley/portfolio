@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { SITE_URL } from "@/lib/site-url";
+import { NEWS } from "@/lib/news";
 import { SITE_SUMMARY } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -54,6 +55,14 @@ export function GET() {
         json: u("/api/blog"),
         feed: u("/feed.xml"),
         items: { html: u("/blog/{slug}"), markdown: u("/md/blog/{slug}"), json: u("/api/blog/{slug}") },
+      },
+      {
+        name: "news",
+        description: `${NEWS.description} ${NEWS.made}`,
+        html: u("/blog/news"),
+        markdown: u("/md/blog/news"),
+        feed: u("/blog/news/feed.xml"),
+        items: { html: u("/blog/news/{slug}"), markdown: u("/md/blog/news/{slug}") },
       },
     ],
     discovery: { llms: u("/llms.txt"), llmsFull: u("/llms-full.txt"), sitemap: u("/sitemap.xml"), feed: u("/feed.xml") },

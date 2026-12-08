@@ -1,0 +1,85 @@
+{
+ "slug": "apple-agent-store",
+ "topic": "Product design",
+ "headline": "Apple has talked internally about an App Store for AI agents, a report says",
+ "dek": "The idea, as reported by Bloomberg's Mark Gurman: you would download an app, and its AI agent would come along. Apple has announced no such store.",
+ "summary": "Apple has discussed letting an app's AI agent install along with the app, Bloomberg's Mark Gurman reports. These are internal talks, not a product. For now, developers can test a link between their app and Siri AI, and Apple opens App Store submission for that in the spring.",
+ "tested": "Nothing to test. The report is from Bloomberg and reached this site through MacRumors, The Verge and iGeeksBlog.",
+ "glance": [
+  [
+   "The agent store",
+   "Internal talks, as reported. One idea among those being considered"
+  ],
+  [
+   "Reported by",
+   "Mark Gurman in his Power On newsletter for Bloomberg, December 6, 2026"
+  ],
+  [
+   "Siri AI for developers",
+   "A preview, opened on November 3, 2026"
+  ],
+  [
+   "Siri AI links reach customers",
+   "In a few months, said Apple on November 3"
+  ],
+  [
+   "Apps with Siri AI links",
+   "Can be submitted in the spring, says Apple"
+  ],
+  [
+   "Siri AI languages",
+   "English, French, Japanese, Korean, Portuguese and Spanish"
+  ]
+ ],
+ "body": [
+  "Apple has talked internally about letting an app bring its own AI agent, Bloomberg reporter Mark Gurman wrote in his Power On newsletter on December 6. An agent is software that gets things done on your behalf. You would download an app, and that app's agent would come with it. Something similar exists today: some iPhone apps also add stickers or a small tool to Apple's Messages app when you install them.",
+  "It is one idea being considered, writes MacRumors, a news site about Apple. The tech news site The Verge adds that Siri, Apple's assistant, could hook into such an agent. Apple hasn't announced anything, says iGeeksBlog, another site about Apple. It adds that the report doesn't say how you would approve an agent or what data it could read.",
+  "MacRumors and The Verge both write that the approach would let Apple keep its App Store business model. Gurman puts that business at more than $20 billion a year, iGeeksBlog writes.",
+  "Gurman's own view is that Apple isn't thinking big enough. He calls a grid of apps a \"legacy approach to software\" and argues that Apple should consider building its software around agents instead.",
+  "## What an app team can build today",
+  "The closest thing developers have today is Siri AI, iGeeksBlog writes. On November 3, Apple opened a preview of it, a new version of Siri, to all developers. An app can bring its content and actions into Siri AI through App Intents, Apple's way for an app to tell the system what it holds and what it can do.",
+  "People ask in their own words, and Siri AI carries out an action the team has built. Apple's examples include checking a delivery and booking a reservation. For complex requests, Apple is adding what it calls skills, which teach Siri AI to combine several actions into a single experience.",
+  "iGeeksBlog describes how this differs from an agent: with App Intents the developer decides exactly what Siri can see and do, while an agent works more on its own.",
+  "The preview runs in the 27.3 betas of iOS, iPadOS, macOS and visionOS. Apple calls it early access before it first ships to customers in a few months. Submission to the App Store opens in the spring. Apple said details about the terms and usage policies would follow.",
+  "Check who can use it before you plan around it. Apple says Siri AI is currently unavailable in the EU on iOS, iPadOS and watchOS, and is not available for users under 13. It also needs a device that runs Apple Intelligence, set to a supported language.",
+  "If you make apps, App Intents is the thing to work on now, iGeeksBlog advises. Apple asks developers to try the preview and share their feedback."
+ ],
+ "media": {
+  "app-and-agent": {
+   "file": "apple-agent-store/app-and-agent.png",
+   "w": 1600,
+   "h": 900,
+   "alt": "A drawing in two parts. On the left, a phone with six app icons, one of them outlined and labelled a travel app, under the words You install an app. An arrow points right to two cards under the words Its AI agent would come with it. The upper card, The app, says you open it and book a trip yourself, as you do now. The lower card, The agent, says it would be installed along with the app, and Siri could work with it.",
+   "caption": "A drawing of the reported idea, with a made-up app.",
+   "credit": "Robert Creative News",
+   "license": "Own work",
+   "source": "https://www.robertcreative.com/blog/news"
+  }
+ },
+ "lead": "app-and-agent",
+ "related": [],
+ "sources": [
+  {
+   "id": "macrumors",
+   "title": "MacRumors on Mark Gurman's newsletter",
+   "url": "https://www.macrumors.com/2026/12/07/apple-ai-agent-app-store-considered/"
+  },
+  {
+   "id": "verge",
+   "title": "The Verge on Mark Gurman's newsletter",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+  },
+  {
+   "id": "igeeks",
+   "title": "iGeeksBlog on Mark Gurman's newsletter",
+   "url": "https://www.igeeksblog.com/apple-ai-agent-app-store/"
+  },
+  {
+   "id": "siri-ai",
+   "title": "Apple developer news, November 3, 2026: Siri AI is now open to all developers",
+   "url": "https://developer.apple.com/news/?id=gdk2umrf"
+  }
+ ],
+ "date": "2026-12-08",
+ "approved": "2026-12-08T19:12:17.807Z"
+}

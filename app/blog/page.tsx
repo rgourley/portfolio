@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { getAllBlogPosts } from "@/lib/content";
 import { fdate, mins } from "@/lib/blog";
 import PostRows, { PostPic as Pic } from "@/components/PostRows";
+import NewsRows from "@/components/NewsRows";
+import { NEWS, getNews } from "@/lib/news";
 import { OPEN_MODELS, inOpenModels } from "@/lib/sections";
 import Page from "@/components/Page";
 import StructuredData from "@/components/StructuredData";
@@ -21,7 +23,8 @@ export const metadata: Metadata = {
 
 export default function BlogPage() {
   const posts = getAllBlogPosts();
-  // Two lanes: the writing, and the Open models section (its latest three here, all of them on its hub)
+  // Three lanes: the news and the Open models section (the latest three of each here, all of them on their own page), and the writing
+  const news = getNews();
   const writing = posts.filter((p) => !inOpenModels(p));
   const models = posts.filter(inOpenModels);
   const f = writing[0];
@@ -45,6 +48,16 @@ export default function BlogPage() {
             <span className="meta">Read &rarr;</span>
           </div>
         </Link>
+      )}
+      {news.length > 0 && (
+        <section className="lane">
+          <div className="lanehead">
+            <h2><Link href={NEWS.path}>News</Link></h2>
+            <p>{NEWS.description} AI helps write these, and a person approves each one.</p>
+            <Link className="k all" href={NEWS.path}>All news &rarr;</Link>
+          </div>
+          <NewsRows stories={news.slice(0, 3)} />
+        </section>
       )}
       {models.length > 0 && (
         <section className="lane">
