@@ -34,7 +34,7 @@ ${profileBlock()}
 - [Resume](${SITE_URL}/resume.md): Experience, skills and roles
 - [Services](${SITE_URL}/services.md): Product design consulting
 - [Leadership](${SITE_URL}/leadership.md): Fractional design leadership
-- [Newsletter](${SITE_URL}${NEWS.path}letter.md): The Autonomy Report, a weekly briefing on agentic AI
+- [Newsletter](${SITE_URL}/newsletter.md): The Autonomy Report, a weekly briefing on agentic AI
 - [Contact](${SITE_URL}/contact.md): How to reach me
 
 ## Case studies

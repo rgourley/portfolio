@@ -83,7 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
-      url: `${baseUrl}/blog/newsletter`,
+      url: `${baseUrl}/newsletter`,
             changeFrequency: 'weekly' as const,
       priority: 0.8,
     },
