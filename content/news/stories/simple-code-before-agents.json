@@ -1,7 +1,7 @@
 {
  "slug": "simple-code-before-agents",
  "topic": "AI workflows",
- "headline": "Before building an AI agent, see if simpler software will do, Anthropic says",
+ "headline": "Anthropic advises trying simpler software before building an AI agent",
  "dek": "The company sells the tools for building AI agents. Its engineers say building the agent is rarely the slow part of a project.",
  "summary": "Anthropic published the process its engineers use to bring AI agents into large companies. It starts by ruling out simpler software, and it rests on the company's own experience, without figures or named customers.",
  "tested": "Not tested by this site. The advice is Anthropic's own account of its work with customers, and the news reports listed under this story repeat it.",
@@ -84,5 +84,11 @@
   }
  ],
  "date": "2026-12-08",
- "approved": "2026-12-08T19:03:25.260Z"
+ "approved": "2026-12-08T19:03:25.260Z",
+ "corrections": [
+  {
+   "date": "2026-12-09",
+   "text": "The headline was reworded to match our style. The facts did not change."
+  }
+ ]
 }
