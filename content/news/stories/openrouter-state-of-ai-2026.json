@@ -1,0 +1,115 @@
+{
+ "slug": "openrouter-state-of-ai-2026",
+ "topic": "AI workflows",
+ "headline": "AI agents sent 79% of OpenRouter's tokens in November",
+ "dek": "Agents typically re-read their own work at each step, so the price of text a model has already seen now decides much of the bill. The figures are OpenRouter's own.",
+ "summary": "OpenRouter's yearly report says keys that behave like agents sent 79% of the tokens on its platform in November 2026, up from 19% in December 2025. Caching, open-weight models and a more input-heavy mix cut what those keys pay per token. The report describes no outside check of its data.",
+ "tested": "Not tested by this site. Every figure is OpenRouter's, from its own traffic. Its report describes no outside check of the data, and i10X says it could not see the raw data.",
+ "glance": [
+  [
+   "Published",
+   "December 8, 2026"
+  ],
+  [
+   "Covers",
+   "December 2025 through November 2026"
+  ],
+  [
+   "Tokens",
+   "3.13 quadrillion, 25 times the year before"
+  ],
+  [
+   "Requests",
+   "209 billion"
+  ],
+  [
+   "Tokens from keys that act like agents",
+   "79% in November, 19% in December 2025"
+  ],
+  [
+   "Spend from keys that act like agents",
+   "54% in November"
+  ],
+  [
+   "Agent input read from cache",
+   "91% in the week of November 9"
+  ],
+  [
+   "Average price per million paid tokens",
+   "$0.88 in early January, $0.14 in late November"
+  ],
+  [
+   "Paid tokens against paid spend",
+   "Tokens grew 52 times, spend 8.4 times, January to November"
+  ],
+  [
+   "Open-weight share of tokens",
+   "78% in the week of November 23"
+  ],
+  [
+   "Whose data",
+   "OpenRouter's own traffic, which it says isn't the whole market"
+  ]
+ ],
+ "body": [
+  "When you type a question into a chat window, the model reads a few lines and writes an answer. An AI agent works differently. It often calls the model many times to finish one task, and at each step it typically sends back the instructions, files and tool results it has already seen.",
+  "OpenRouter gives developers and companies one API to models from dozens of AI labs. On December 8 it published a report on a year of its own traffic. By November 2026, API keys that behave like agents sent 79% of all tokens, up from 19% in December 2025. A key is the login that software uses to reach the API. Tokens are the pieces of text a model reads and writes, and what customers pay for.",
+  "The platform handled 3.13 quadrillion tokens from December 2025 through November 2026, 25 times as many as the year before. OpenRouter puts agents first among the causes.",
+  "![[chart]]",
+  "## Why the average price per token fell",
+  "In October, the average agent request carried 86,200 tokens, against about 3,500 for a key OpenRouter classifies as human. Input made up 99% of agent usage that month.",
+  "Caching lets a model reuse text it has already processed, at a lower cost. In OpenRouter's figures, the average uncached input token costs nearly 8 times as much as a cached one, and the average output token costs 28 times as much.",
+  "Between the week of December 1, 2025 and the week of November 9, the share of agent input read from cache rose from 55% to 91%. OpenRouter says this did more to lower costs than any cut to list prices.",
+  "Counted per million tokens, agent traffic went from the most expensive on the platform to the cheapest. In the first week of January, agent keys paid $1.00 per million tokens, more than human keys. By November they paid $0.12, less than a third of what human keys paid.",
+  "Output tokens cost several times more than input tokens, so sending more input for every token of output mechanically lowers a customer's average price. Agentic keys drove essentially all of that change, from 61 input tokens per output token in January to 94 in November. Across the whole platform, the report credits a more input-heavy mix with 16 percentage points of the fall in the average price.",
+  "Traffic also moved to open-weight models, which any provider can run once published. Across all keys, they handled 78% of tokens by the week of November 23, up from 31% in the week of December 1, 2025. Closed models still take nearly three-quarters of every dollar spent there. For agentic keys, the report says, open-weight models and higher cache rates \"carried almost equal weight\".",
+  "## What the numbers leave out",
+  "This is one company's traffic, and OpenRouter says it isn't the whole market. The news site i10X adds that the report cannot show how representative OpenRouter's customers are of companies that buy directly from labs.",
+  "OpenRouter scores each key on seven signals, such as how often it calls tools and how quickly its requests follow each other. A key that scores 0.5 or higher counts as agentic, one below 0.25 as human, and the rest as mixed. The label describes how a key behaves, not specifically who or what is behind it. A person could be closely supervising an agentic key. The report adds that some keys labeled human may be software doing simpler tasks, which would make the 79% an undercount.",
+  "OpenRouter's report describes no outside check of its data. i10X says OpenRouter's raw data was not available to it.",
+  "If your product runs an agent, look at how much of each request the model has seen before. i10X advises builders to keep prompts and tool definitions stable so the cache can match them, and to compare models on cost per finished task rather than list price per token."
+ ],
+ "media": {
+  "photo": {
+   "file": "openrouter-state-of-ai-2026/option-3.jpg",
+   "w": 2048,
+   "h": 1360,
+   "alt": "Rows of server racks with blue lights in a data center.",
+   "credit": "BalticServers.com, Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+   "caption": "A data center, not OpenRouter's."
+  },
+  "chart": {
+   "file": "openrouter-state-of-ai-2026/option-5.png",
+   "w": 1600,
+   "h": 900,
+   "alt": "A bar chart. Keys that behave like agents sent 19% of tokens on OpenRouter in December 2025 and 79% in November 2026.",
+   "caption": "A drawing made from OpenRouter's figures.",
+   "credit": "Robert Creative News",
+   "license": "Own work",
+   "source": "https://www.robertcreative.com/blog/news"
+  }
+ },
+ "lead": "photo",
+ "related": [],
+ "sources": [
+  {
+   "id": "report",
+   "title": "OpenRouter's State of AI, 2026 report",
+   "url": "https://openrouter.ai/state-of-ai/2026"
+  },
+  {
+   "id": "unite",
+   "title": "Unite.AI on the report",
+   "url": "https://www.unite.ai/openrouter-reports-25-fold-token-growth-as-agent-use-surges/"
+  },
+  {
+   "id": "i10x",
+   "title": "i10X News on the report",
+   "url": "https://i10x.ai/news/openrouter-state-of-ai-2026-agents-79-percent-tokens-caching-open-weight"
+  }
+ ],
+ "date": "2026-12-09",
+ "approved": "2026-12-09T18:16:44.906Z"
+}
