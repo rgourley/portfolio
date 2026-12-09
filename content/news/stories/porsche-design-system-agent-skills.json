@@ -1,0 +1,132 @@
+{
+ "slug": "porsche-design-system-agent-skills",
+ "topic": "AI workflows",
+ "headline": "Porsche ships its design system's AI instructions inside the npm package",
+ "dek": "Porsche says the skills update with the library, so an AI coding agent reads the rules for the version you installed. It has set aside its own MCP server for now.",
+ "summary": "The Porsche Design System puts Agent Skills for Claude Code, GitHub Copilot and Codex in its npm packages, matched to the installed version. Porsche has set aside its own MCP server, and the task to offer the documentation as Markdown for agents is marked done.",
+ "tested": "Not tested by this site. The skills were not installed or tried. On December 9, 2026 the live documentation site refused this site's plain web request for llms.txt and a Markdown page, which does not show whether those files exist. The one page that answered, the skills introduction, held almost no text without a browser that runs its scripts. The 48% figure and the suggested check come from an article on smashingmagazine.com by Luke Murphy of zeroheight, which zeroheight supported. Everything else comes from Porsche's documentation, changelog and GitHub issues.",
+ "glance": [
+  [
+   "In stable releases since",
+   "Version 4.6.0, August 20, 2026"
+  ],
+  [
+   "Skills",
+   "Knowledge and Audit Deprecations"
+  ],
+  [
+   "Tools named",
+   "Claude Code, GitHub Copilot, Codex"
+  ],
+  [
+   "Variants",
+   "js, angular, react, vue"
+  ],
+  [
+   "Install",
+   "`npx pds-skill` with `--package` and `--location`"
+  ],
+  [
+   "Porsche's own MCP server",
+   "Set aside, in a private repository"
+  ],
+  [
+   "Docs as Markdown and llms.txt",
+   "Task marked done on December 9"
+  ],
+  [
+   "Public",
+   "The npm packages and the documentation site"
+  ]
+ ],
+ "body": [
+  "You ask an AI coding tool for a sign-in form built with your design system. Porsche's Knowledge Skill page names the risk: an assistant suggesting APIs that do not exist in the installed version.",
+  "The Porsche Design System, Porsche's library of web components, styles and design tokens, puts the instructions for AI tools inside its npm packages. They are called Agent Skills, and they have been in stable releases since version 4.6.0 on August 20.",
+  "An Agent Skill is an open format: a folder with a `SKILL.md` text file plus optional scripts and reference files.",
+  "AI tools don't look inside `node_modules`. So the command `npx pds-skill`, given the package with `--package` and a folder with `--location`, links the skills into the folder your tool reads. That is `.claude/skills` for Claude Code, `.agents/skills` for Codex and GitHub Copilot, and `.github/skills` for Copilot as well.",
+  "Porsche gives two reasons. Updating the design system updates the skills, so there is no separate skill to keep current. And the skills describe the version the project has installed.",
+  "![[diagram]]",
+  "In October a Porsche Design System team member wrote in a public GitHub issue that an internal kit for designers held a copy of the skill from an early test build of 4.6.0, while the latest release was 4.8.0. The same issue proposes a separate package for skills that don't depend on the version.",
+  "## In the package",
+  "The Knowledge Skill covers components with their properties, slots and events, code examples, styles and tokens, and accessibility requirements. Since version 4.8.0 on October 2 it also holds patterns and page templates, such as a header, a footer and a landing page.",
+  "The Audit Deprecations Skill arrived with version 4.7.0 on September 9. It scans a project for Porsche Design System APIs that are deprecated in the installed version and scheduled for removal in the next major release. It runs only when you ask and never changes your code. The documentation says its reports are not guaranteed to find every usage and apply only to the version they name, so run a new audit after upgrading.",
+  "## What is missing",
+  "MCP is a protocol that lets an AI tool use tools and data from a server. Porsche offers no such server of its own. An October GitHub issue lists one as set aside, in a private repository, with the note \"Knowledge skills currently work better\". In a survey of 123 practitioners by zeroheight, a maker of design system documentation software, 48% of teams already run one. Luke Murphy of zeroheight reported that this month, in an article zeroheight supported.",
+  "The package route leaves out people without an npm project. For them Porsche planned to publish its documentation pages as Markdown, except the changelog and interactive-only pages, with an `llms.txt` file as an index. The GitHub task for that is marked done, after a run of commits on December 9.",
+  "The npm packages and the documentation site are public. The issue lists the rest as internal or private: accessibility audit skills, a designers' kit with a skill that turns a Figma frame into a prototype, and a VS Code extension still in development.",
+  "How well the skills work is still open. The October issue asks which sample apps and prompts define good output.",
+  "If your team uses the Porsche Design System, link the skills and give your agent a page you have already built by hand, then count what you have to fix. If you run your own design system, Murphy suggests a first check: turn JavaScript off, load a component page and see whether the content is still there."
+ ],
+ "media": {
+  "photo": {
+   "file": "porsche-design-system-agent-skills/option-3.jpg",
+   "w": 1920,
+   "h": 1280,
+   "alt": "A blue Porsche sports car on show at a motor show.",
+   "credit": "Matti Blume, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_Touring,_IAA_2017,_Frankfurt_(1Y7A2766).jpg"
+  },
+  "diagram": {
+   "file": "porsche-design-system-agent-skills/option-4.png",
+   "w": 1600,
+   "h": 900,
+   "alt": "A diagram. The Porsche Design System npm package holds the components and the Agent Skills. The pds-skill command links the skills to an AI coding tool such as Claude Code, GitHub Copilot or Codex, which reads the rules for the installed version.",
+   "caption": "A drawing made from Porsche's documentation.",
+   "credit": "Robert Creative News",
+   "license": "Own work",
+   "source": "https://www.robertcreative.com/blog/news"
+  }
+ },
+ "lead": "photo",
+ "related": [],
+ "sources": [
+  {
+   "id": "skills",
+   "title": "Porsche Design System documentation: introduction to Agent Skills",
+   "url": "https://raw.githubusercontent.com/porsche-design-system/porsche-design-system/main/packages/storefront/src/app/(main)/skills/introduction/general/page.mdx"
+  },
+  {
+   "id": "install",
+   "title": "Porsche Design System documentation: installing the skills",
+   "url": "https://raw.githubusercontent.com/porsche-design-system/porsche-design-system/main/packages/storefront/src/app/(main)/skills/introduction/installation/page.mdx"
+  },
+  {
+   "id": "knowledge",
+   "title": "Porsche Design System documentation: the Knowledge Skill",
+   "url": "https://raw.githubusercontent.com/porsche-design-system/porsche-design-system/main/packages/storefront/src/app/(main)/skills/knowledge/page.mdx"
+  },
+  {
+   "id": "audit",
+   "title": "Porsche Design System documentation: the Audit Deprecations Skill",
+   "url": "https://raw.githubusercontent.com/porsche-design-system/porsche-design-system/main/packages/storefront/src/app/(main)/skills/audit-deprecations/page.mdx"
+  },
+  {
+   "id": "changelog",
+   "title": "Porsche Design System components changelog",
+   "url": "https://raw.githubusercontent.com/porsche-design-system/porsche-design-system/main/packages/components/CHANGELOG.md"
+  },
+  {
+   "id": "toolkit-issue",
+   "title": "Porsche Design System GitHub issue 4771: the state of its AI tooling",
+   "url": "https://github.com/porsche-design-system/porsche-design-system/issues/4771"
+  },
+  {
+   "id": "llms-issue",
+   "title": "Porsche Design System GitHub issue 4142: documentation as Markdown and llms.txt",
+   "url": "https://github.com/porsche-design-system/porsche-design-system/issues/4142"
+  },
+  {
+   "id": "check",
+   "title": "This site's check of the Porsche Design System website, December 9, 2026",
+   "url": "https://designsystem.porsche.com/v4/llms.txt"
+  },
+  {
+   "id": "smashing",
+   "title": "Smashing Magazine: How to make your design system documentation AI-ready",
+   "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"
+  }
+ ],
+ "date": "2026-12-09",
+ "approved": "2026-12-09T18:15:34.885Z"
+}
