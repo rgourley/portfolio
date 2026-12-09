@@ -1,7 +1,7 @@
 {
  "slug": "apple-agent-store",
  "topic": "Product design",
- "headline": "Apple has talked internally about an App Store for AI agents, a report says",
+ "headline": "Apple has reportedly discussed an App Store for AI agents",
  "dek": "The idea, as reported by Bloomberg's Mark Gurman: you would download an app, and its AI agent would come along. Apple has announced no such store.",
  "summary": "Apple has discussed letting an app's AI agent install along with the app, Bloomberg's Mark Gurman reports. These are internal talks, not a product. For now, developers can test a link between their app and Siri AI, and Apple opens App Store submission for that in the spring.",
  "tested": "Nothing to test. The report is from Bloomberg and reached this site through MacRumors, The Verge and iGeeksBlog.",
@@ -81,5 +81,11 @@
   }
  ],
  "date": "2026-12-08",
- "approved": "2026-12-08T19:12:17.807Z"
+ "approved": "2026-12-08T19:12:17.807Z",
+ "corrections": [
+  {
+   "date": "2026-12-09",
+   "text": "The headline was reworded to match our style. The facts did not change."
+  }
+ ]
 }
