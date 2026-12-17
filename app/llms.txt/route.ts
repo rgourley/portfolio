@@ -45,6 +45,7 @@ ${work}
 - [All projects](${SITE_URL}/projects.md): The index, with a JSON twin at ${SITE_URL}/api/projects
 - [Quant Garage](${SITE_URL}/projects/quant-garage.md): Pro market research without a terminal
 - [Financial UI Suite](${SITE_URL}/projects/financial-ui-suite.md): A Claude Code plugin for financial interfaces
+- [Market Theories](${SITE_URL}/projects/market-theories.md): Popular trading ideas, tested on years of US market data
 - [Proxies](${SITE_URL}/projects/proxies.md): Simulated stakeholder reviews
 - [Market Coaster](${SITE_URL}/coaster/about.md): Ride a real stock chart as a roller coaster (the ride is at ${SITE_URL}/coaster)
 - [Font size checker](${SITE_URL}/tools/font-sizes.md): Every font size, weight and line height on any page, one click

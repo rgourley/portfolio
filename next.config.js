@@ -1,7 +1,8 @@
 // Pages with a markdown twin at /md/<page>; the same list as lib/md-routes.ts.
 const MD_PAGES = [
   'about', 'resume', 'contact', 'newsletter', 'leadership', 'services', 'projects', 'projects/proxies',
-  'projects/quant-garage', 'projects/financial-ui-suite', 'coaster/about', 'tools/font-sizes', 'work', 'blog',
+  'projects/quant-garage', 'projects/financial-ui-suite', 'projects/market-theories', 'projects/market-theories/same-day-options',
+  'projects/market-theories/monthly-expiry', 'projects/market-theories/weekly-expiry', 'coaster/about', 'tools/font-sizes', 'work', 'blog',
 ];
 
 /** @type {import('next').NextConfig} */

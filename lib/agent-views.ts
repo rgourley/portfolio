@@ -16,6 +16,7 @@ import { GH as QUANT_GH, WFL, TOOLS } from "@/lib/quant-garage";
 import { GH as SUITE_GH, PATT, STY } from "@/lib/financial-ui-suite";
 import { CTRL } from "@/lib/coaster-about";
 import { R } from "@/lib/links";
+import { THEORIES, TESTED, theoryMarkdown, theoryPath, type Theory } from "@/lib/market-theories";
 import { MD_ROUTES, type MdRoute } from "@/lib/md-routes";
 import { NEWS, getNews, getNewsStory, newsMarkdown, storyPath } from "@/lib/news";
 import { OPEN_MODELS, openModelGroups } from "@/lib/sections";
@@ -27,6 +28,10 @@ export interface AgentView {
   title: string;
   /** the plain text under the heading */
   body: string;
+}
+
+function theoryView(t: Theory): AgentView {
+  return { title: t.question, body: theoryMarkdown(t) };
 }
 
 /** The footer under every page view but the home: who this is, and where the overview and the index are. */
@@ -250,6 +255,20 @@ ${ISSUES.map((x) => "  - " + x).join("\n")}`,
       `- install: claude plugin marketplace add ${SUITE_GH}; /plugin install financial-ui-suite@financial-ui-suite-dev`,
     ].join("\n"),
   }),
+
+  "/projects/market-theories": () => ({
+    title: "Market Theories",
+    body: [
+      "- what: popular ideas about why stock prices move, each tested on US market data with the plan and pass mark written first",
+      ...THEORIES.map((t) => `- ${t.question} ${t.answer} ${t.short} ${SITE_URL}/md${theoryPath(t)}`),
+      "- data: Massive REST API, 2017 to 2026 (the SPY test from December 2022)",
+      `- tested: ${TESTED}`,
+      "- not investment advice",
+    ].join("\n"),
+  }),
+  "/projects/market-theories/same-day-options": () => theoryView(THEORIES[0]),
+  "/projects/market-theories/monthly-expiry": () => theoryView(THEORIES[1]),
+  "/projects/market-theories/weekly-expiry": () => theoryView(THEORIES[2]),
 
   "/coaster/about": () => ({
     title: "Market Coaster",
