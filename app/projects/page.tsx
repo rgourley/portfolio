@@ -12,7 +12,7 @@ import { agentMarkdown } from "@/lib/agent-views";
 export const metadata: Metadata = {
   alternates: { canonical: "/projects" },
   title: "Projects | Tools, Plugins and Experiments",
-  description: "Tools, plugins, games and experiments by Robert Gourley: ClawStreet, Market City, Amphora, Git Kingdom, quant-garage, financial-ui-suite, geofaces, smells-like-alpha and Proxies.",
+  description: "Tools, plugins, games and experiments by Robert Gourley: Market Theories, ClawStreet, Market City, Amphora, Git Kingdom, quant-garage, financial-ui-suite, geofaces, smells-like-alpha and Proxies.",
   openGraph: { title: "Projects | Tools, Plugins and Experiments", description: "Things I build outside work, mostly for agents and markets.", url: "/projects" },
 };
 
@@ -23,7 +23,7 @@ export default function ProjectsPage() {
       <StructuredData data={pageSchema({ type: "CollectionPage", path: "/projects", name: "Projects", description: "Tools, plugins and experiments by Robert Gourley.", extra: { mainEntity: { "@type": "ItemList", itemListElement: PROJ.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: p.internal ? SITE_URL + p.url : p.url, name: p.name })) } } })} />
       <header className="hd">
         <h1>Projects</h1>
-        <div className="k"><span><b>9</b> projects</span><span>Tools, plugins, games and experiments</span></div>
+        <div className="k"><span><b>{PROJ.length}</b> projects</span><span>Tools, plugins, games and experiments</span></div>
         <p>Things I build outside work, mostly for agents and markets. Most are open source. All of them taught me something I used the next week.</p>
       </header>
       <div className="cards">

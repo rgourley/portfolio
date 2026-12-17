@@ -21,6 +21,7 @@ export const R = {
   proxies: "/projects/proxies",
   "quant-garage": "/projects/quant-garage",
   "financial-ui-suite": "/projects/financial-ui-suite",
+  "market-theories": "/projects/market-theories",
   coaster: "/coaster/about",
   "font-sizes": "/tools/font-sizes",
 } as const;

@@ -19,6 +19,7 @@ const PAGES: MdRoute[] = [
   "/projects/proxies",
   "/projects/quant-garage",
   "/projects/financial-ui-suite",
+  "/projects/market-theories",
   "/coaster/about",
   "/tools/font-sizes",
 ];
